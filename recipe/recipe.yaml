@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-prometheus
-  version: 0.66b2
+  version: "0.66b3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_exporter_prometheus-${{ version }}.tar.gz
-  sha256: ada6b2507a31e10405f686e6a8498cb463a6931b5791337b04cfe14288db497f
+  sha256: 89a70c3ac5a9695b101a5e1c663407ce260d867822772504bd1a9a0f37f298c4
 
 build:
   number: 0
