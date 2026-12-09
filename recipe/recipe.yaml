@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-prometheus
-  version: "0.66b3"
+  version: "0.67b1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_exporter_prometheus-${{ version }}.tar.gz
-  sha256: 89a70c3ac5a9695b101a5e1c663407ce260d867822772504bd1a9a0f37f298c4
+  sha256: 465a4c05185363017c3a2ca85708f985e35236330a0a58bc94d6792e08562fa1
 
 build:
   number: 0
@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.12,<2.dev0
-    - opentelemetry-sdk >=1.45.2,<1.46.dev0
+    - opentelemetry-sdk ~=1.46.1
     - prometheus_client >=0.5.0,<1.0.0
 tests:
   - python:
