@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.12,<2.dev0
-    - opentelemetry-sdk ~=1.46.1
+    - opentelemetry-sdk ~=1.46.2
     - prometheus_client >=0.5.0,<1.0.0
 tests:
   - python:
